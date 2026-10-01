@@ -21,11 +21,9 @@ The [Rules Index](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/
 | Contact and contested-action resolution | [Prototype Combat and Contested Actions](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/13-prototype-combat-and-contested-actions.md) |
 | Commander identity and safe roleplay | [Prototype Roleplay Layer](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/17-prototype-roleplay-layer.md) |
 
-## Decision history and source-status caveat
+## Decision history and validation status
 
-The [Rule-Owner Decisions page](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md) is intended to record the dispositions of audit questions #127, #146, #155, and #164. The [roadmap](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/project-roadmap.md) and [packet index](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/09-prototype-packet-index.md) state that the four clarifications have merged and are recorded. However, the current text of the Rule-Owner Decisions page and Rules Index still includes wording that calls those clarifications proposed or pending. This is a documentation-status inconsistency, not a license to reinterpret the rules.
-
-For now, use the actual current rule text on `main` and the merged [PR #168](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/168) as evidence of the merged changes. Do not treat this wiki as resolving the inconsistency; repository documentation should be reconciled through the normal review process.
+The four audited rule-owner clarifications for issues #127, #146, #155, and #164 are incorporated in the current packet through merged [PR #168](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/168) and recorded in the [Rule-Owner Decisions page](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md). [PR #171](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/171) reconciled the repository's status wording. Human-playtest validation remains pending; use the current rule text on `main` as authoritative.
 
 ## How to handle uncovered cases
 
