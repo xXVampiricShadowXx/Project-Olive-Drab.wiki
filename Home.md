@@ -1,19 +1,25 @@
 # Project Olive Drab
 
-Project Olive Drab is a documentation-first, roleplaying wargame in development. This wiki is a reader-friendly guide and navigation hub; the version-controlled repository documentation remains the authoritative source for rules, procedures, scenarios, and project decisions.
+Project Olive Drab is a documentation-first, real-time roleplaying wargame in development. This wiki is a sourced guide and navigation layer. The version-controlled repository is authoritative for rules, procedures, scenarios, and decisions.
 
-## Start here
+## Wiki guide
 
-- [Repository overview](https://github.com/xXVampiricShadowXx/Project-Olive-Drab)
-- [Project roadmap](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/project-roadmap.md)
-- [Prototype packet index](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/09-prototype-packet-index.md)
-- [First human test quick start and acceptance crosswalk](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/19-first-human-test-quick-start.md)
-- [Open rule-owner decisions](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md)
+- [Project overview](Project-Overview) — concept, design goals, and roadmap status.
+- [Design and command model](Design-and-Command-Model) — core loop, roles, information boundaries, and hierarchy.
+- [Prototype at a glance](Prototype-at-a-Glance) — current Brackenford prototype and its scope.
+- [Rules and decisions](Rules-and-Decisions) — canonical rules locations and decision-record status.
+- [First human test](First-Human-Test) — approved test boundary, preparation flow, and outstanding prerequisites.
+- [Playtesting and readiness](Playtesting-and-Readiness) — preparation resources and what evidence they do and do not provide.
+- [Source and document guide](Source-and-Document-Guide) — repository documentation catalog and source links.
 
 ## Current status
 
-The first human test is planned as a live-supervised, one-day Brackenford scenario. Its quick start is an entry point to the existing packet, not a replacement for the full documentation or an independent source of rules. Human-test validation has not yet occurred. Discord setup, shared map preparation, and participant roster/briefing prerequisites remain outstanding; see [issues #14–#16](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/issues).
+The first-test packet is assembled for a live-supervised, one-day Brackenford test. Human-test validation has **not** occurred. Discord setup, shared-map preparation, and participant/briefing readiness remain external prerequisites tracked in [issues #14-#16](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/issues).
 
-## Keeping this wiki current
+Start with the [prototype packet index](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/09-prototype-packet-index.md) for the authoritative packet read order.
 
-When the project changes, update this overview and its links to match the current `main` branch. Do not copy rule text here as a competing authority; link to the canonical repository documents instead. Record unresolved questions as unresolved until the project owner decides them.
+## Wiki maintenance rule
+
+Keep summaries brief, factual, and linked to their primary sources on `main`. Do not copy rules into the wiki as an alternative authority. When sources conflict or a status changes, flag the discrepancy and verify the merged rule/document before updating the summary.
+
+**Last source review:** repository `main` at merge commit [`601187a`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/601187a04b07229ea196fc2a9a163f5157992df1), following PR #170.
