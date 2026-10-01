@@ -16,6 +16,8 @@ The broader prototype supports a seven-day clock and overnight freeze, but those
 
 Use the packet's full instructions; this checklist is navigation only:
 
+For a plain-language participant orientation, see the [Player Playtest Packet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/player-playtest-packet.md). It summarizes existing materials and does not replace them.
+
 1. Follow the [packet index read order](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/09-prototype-packet-index.md).
 2. Prepare from the [GM setup checklist](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/10-gm-setup-checklist.md).
 3. Complete the [initial briefing template](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/14-initial-scenario-briefing-template.md).

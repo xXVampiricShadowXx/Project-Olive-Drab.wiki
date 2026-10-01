@@ -10,6 +10,7 @@ Project Olive Drab is a documentation-first, real-time roleplaying wargame in de
 - [Rules and decisions](Rules-and-Decisions) — canonical rules locations and decision-record status.
 - [First human test](First-Human-Test) — approved test boundary, preparation flow, and outstanding prerequisites.
 - [Playtesting and readiness](Playtesting-and-Readiness) — preparation resources and what evidence they do and do not provide.
+- [Player Playtest Packet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/player-playtest-packet.md) — plain-language orientation for commanders, the GM, and optional observers.
 - [Source and document guide](Source-and-Document-Guide) — repository documentation catalog and source links.
 
 ## Current status
@@ -22,4 +23,4 @@ Start with the [prototype packet index](https://github.com/xXVampiricShadowXx/Pr
 
 Keep summaries brief, factual, and linked to their primary sources on `main`. Do not copy rules into the wiki as an alternative authority. When sources conflict or a status changes, flag the discrepancy and verify the merged rule/document before updating the summary.
 
-**Last source review:** repository `main` at merge commit [`d8b580c`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/d8b580cfb3b60c2cbaeef21e82a64fddae6bee6f), following PR #171.
+**Last source review:** repository `main` at merge commit [`17b562c`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/17b562c2ba8040bbf71e9af89885ad893025bb75), following PR #172.

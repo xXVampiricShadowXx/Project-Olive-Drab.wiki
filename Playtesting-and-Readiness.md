@@ -10,6 +10,7 @@ An AI-assisted or solo rehearsal can examine whether documents and procedures ar
 
 Use the repository indexes for their full sequences and requirements:
 
+- [Player Playtest Packet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/player-playtest-packet.md) — plain-language orientation for commanders, the GM, and optional observers; it adds no rules and its human-playtest validation remains pending.
 - [Pre-test Tooling Index](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/pre-test-tooling-index.md) — source-of-truth list for snapshot preparation, external checks, onboarding, rehearsal, operational records, example packet, and post-test decisions.
 - [Human Playtest Readiness Guide](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/human-playtest-readiness-guide.md) — GM-owned go/no-go checks covering people, communication, map layers, records, consent, test clock, and closeout.
 - [Human Communication and Order Rehearsal](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/human-communication-order-rehearsal.md) — separate rehearsal before accepting operational orders.
