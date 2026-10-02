@@ -36,7 +36,7 @@ The following four dispositions for issue #173 are recorded in the same source p
 
 These summaries reflect recorded dispositions only. Human-playtest validation remains pending.
 
-The recorded wording for the secondary conditions is to keep Preservation, Evacuation, and Information discipline available and have the GM decide whether a side achieved a selected condition. The merged source also describes an operational procedure—no more than one condition in an early playtest, selected and published by the GM to both commanders before the first order. That selection procedure is the Director's interpretation of the owner's wording and is pending the owner's confirmation; do not present it as confirmed owner intent. See [PR #177](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/177) and the current [Rule-Owner Decisions page](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md).
+All three secondary conditions—Preservation, Evacuation, and Information discipline—are in play; none is selected in advance. The GM publishes all three to both commanders before the first order, then determines after the game ends whether either side achieved any of them. These outcomes do not override the primary objective. This owner decision is recorded in merged [PR #178](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/178) and the current [Rule-Owner Decisions page](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md). Human-playtest validation remains pending.
 
 ## How to handle uncovered cases
 
