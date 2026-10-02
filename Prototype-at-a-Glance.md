@@ -10,6 +10,8 @@ The GM maintains a master map; each commander receives a filtered view. A force 
 
 The authoritative Brackenford map is a six-column by five-row sector grid. Town control depends on the two central control pairs, Market Square (`C3/D3`) and Town Hall Quarter (`C4/D4`). The two approach pairs are useful objectives but do not independently establish town control. The map specification and hidden/filtered information model are in [Town Map and Terrain Sectors](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/12-town-map-and-terrain-sectors.md); the control test and end procedure are in [Control and Victory Conditions](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/08-control-and-victory-conditions.md).
 
+The existing optional secondary conditions are Preservation, Evacuation, and Information discipline. The GM adjudicates whether the selected condition was achieved. The repository's current text also directs the GM to use no more than one in an early playtest and publish the selection to both commanders before the first order; that selection procedure is the Director's interpretation of the owner's wording and remains pending owner confirmation. It does not alter the primary town-control result. Human-playtest validation remains pending. See [Control and Victory Conditions](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/08-control-and-victory-conditions.md) and [Rule-Owner Decisions](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md).
+
 ## Procedure at a glance
 
 - Use the packet read order and GM setup materials.

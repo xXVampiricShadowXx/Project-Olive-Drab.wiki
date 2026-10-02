@@ -34,7 +34,9 @@ The following four dispositions for issue #173 are recorded in the same source p
 | Observer role | Observers are a playtest-only role: they watch and document, do not post unless engaged by a commander or GM, and are not part of the final actual game. |
 | Scenario clock rate | Scenario time advances at the same rate as real time: one real-time minute equals one scenario-clock minute. |
 
-These summaries reflect recorded dispositions only. Human-playtest validation remains pending, and the optional secondary condition in the control-and-victory rules remains undecided.
+These summaries reflect recorded dispositions only. Human-playtest validation remains pending.
+
+The recorded wording for the secondary conditions is to keep Preservation, Evacuation, and Information discipline available and have the GM decide whether a side achieved a selected condition. The merged source also describes an operational procedure—no more than one condition in an early playtest, selected and published by the GM to both commanders before the first order. That selection procedure is the Director's interpretation of the owner's wording and is pending the owner's confirmation; do not present it as confirmed owner intent. See [PR #177](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/177) and the current [Rule-Owner Decisions page](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md).
 
 ## How to handle uncovered cases
 
