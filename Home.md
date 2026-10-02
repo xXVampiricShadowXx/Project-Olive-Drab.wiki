@@ -11,6 +11,7 @@ Project Olive Drab is a documentation-first, real-time roleplaying wargame in de
 - [First human test](First-Human-Test) — approved test boundary, preparation flow, and outstanding prerequisites.
 - [Playtesting and readiness](Playtesting-and-Readiness) — preparation resources and what evidence they do and do not provide.
 - [Player Playtest Packet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/player-playtest-packet.md) — plain-language orientation for commanders, the GM, and optional observers.
+- Setup build sheets for the external prerequisites: [Discord Build Sheet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/discord-build-sheet.md) (#14), [Shared Map Build Sheet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/shared-map-build-sheet.md) (#15), and [Collaborative Setup Session Agenda](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/collaborative-setup-session-agenda.md) — instructions only; nothing has been built or verified yet.
 - [Source and document guide](Source-and-Document-Guide) — repository documentation catalog and source links.
 
 ## Current status
@@ -23,4 +24,4 @@ Start with the [prototype packet index](https://github.com/xXVampiricShadowXx/Pr
 
 Keep summaries brief, factual, and linked to their primary sources on `main`. Do not copy rules into the wiki as an alternative authority. When sources conflict or a status changes, flag the discrepancy and verify the merged rule/document before updating the summary.
 
-**Last source review:** repository `main` at merge commit [`af73f4e`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/af73f4e169e36eb43be1f8ae4701bb70b56dcd74), following PR #181.
+**Last source review:** repository `main` at merge commit [`d2f5db9`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/d2f5db9b59371261a43fd278f9ba3cf9278a27c3), following PR #182.

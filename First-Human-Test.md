@@ -39,6 +39,8 @@ Human-test validation has **not** occurred. Before play, external owners must co
 - [#15: Prepare the shared Brackenford map and filtered views](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/issues/15)
 - [#16: Confirm the human playtest roster, succession, and consent briefing](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/issues/16)
 
+Step-by-step setup instructions for #14 and #15 are in the [Discord Build Sheet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/discord-build-sheet.md) and [Shared Map Build Sheet](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/shared-map-build-sheet.md), with a [Collaborative Setup Session Agenda](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/playtesting/collaborative-setup-session-agenda.md) for building them live with the team. These are instructions only; the issues stay open until people complete and verify the setup.
+
 The roadmap and readiness documents distinguish repository-side preparation from setup or participation that only real people can complete. Do not report the test as run or validated until participants complete it and the resulting evidence is recorded.
 
 ## Primary sources
