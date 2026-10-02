@@ -25,6 +25,17 @@ The [Rules Index](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/
 
 The four audited rule-owner clarifications for issues #127, #146, #155, and #164 are incorporated in the current packet through merged [PR #168](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/168) and recorded in the [Rule-Owner Decisions page](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/18-open-rule-owner-decisions.md). [PR #171](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/pull/171) reconciled the repository's status wording. Human-playtest validation remains pending; use the current rule text on `main` as authoritative.
 
+The following four dispositions for issue #173 are recorded in the same source page:
+
+| Question | Recorded disposition |
+|---|---|
+| Resuming after a pause | The GM decides when play resumes after discussing readiness with the players. |
+| Succession in a two-player game | Succession and temporary command do not apply when there is only one commander per side; no succession contacts are required. The broader procedure remains for games with additional eligible commanders. |
+| Observer role | Observers are a playtest-only role: they watch and document, do not post unless engaged by a commander or GM, and are not part of the final actual game. |
+| Scenario clock rate | Scenario time advances at the same rate as real time: one real-time minute equals one scenario-clock minute. |
+
+These summaries reflect recorded dispositions only. Human-playtest validation remains pending, and the optional secondary condition in the control-and-victory rules remains undecided.
+
 ## How to handle uncovered cases
 
 During live play, use the applicable repository procedure. If it does not cover a case, the documented GM process is to make a temporary ruling, state and record its basis, apply it consistently to materially equivalent situations, and retain the gap for post-game review. See [Fairness and Disputed Rulings](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/04-game-master-and-player-roles.md). A temporary ruling is not a permanent owner decision.
