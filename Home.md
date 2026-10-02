@@ -23,4 +23,4 @@ Start with the [prototype packet index](https://github.com/xXVampiricShadowXx/Pr
 
 Keep summaries brief, factual, and linked to their primary sources on `main`. Do not copy rules into the wiki as an alternative authority. When sources conflict or a status changes, flag the discrepancy and verify the merged rule/document before updating the summary.
 
-**Last source review:** repository `main` at merge commit [`817370d`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/817370dc1f825c2ca885d5046ccda0f5ac6e4ea1), following PR #180.
+**Last source review:** repository `main` at merge commit [`af73f4e`](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/commit/af73f4e169e36eb43be1f8ae4701bb70b56dcd74), following PR #181.
