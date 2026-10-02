@@ -34,7 +34,13 @@ The following four dispositions for issue #173 are recorded in the same source p
 | Observer role | Observers are a playtest-only role: they watch and document, do not post unless engaged by a commander or GM, and are not part of the final actual game. |
 | Scenario clock rate | Scenario time advances at the same rate as real time: one real-time minute equals one scenario-clock minute. |
 
-These summaries reflect recorded dispositions only. Human-playtest validation remains pending.
+The four #173 summaries above reflect their recorded dispositions. A separate user decision for [#185 — Observer visibility](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/issues/185) establishes the Observer as a playtest auditor:
+
+| Issue | Recorded decision |
+|---|---|
+| [#185 — Observer visibility](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/issues/185) | Read-only access to all seven core game channels, including both private side channels and both GM records; view-only access to the map master and both filtered views. The Observer cannot post game content except the `Text reply` option in `#observer-response`, and must never reveal private or GM-only information to either commander. |
+
+Human-playtest validation remains pending.
 
 The two secondary conditions—Preservation and Evacuation—are in play; neither is selected in advance. The GM publishes both to both commanders before the first order, then determines after the game ends whether either side achieved either condition. They do not override the primary objective. Information discipline is a separate standing expectation throughout play, not a secondary condition. For the first playtest, the GM decides whether an identified breach has a consequence and what it is; no penalty is required. The current [Control and Victory Conditions](https://github.com/xXVampiricShadowXx/Project-Olive-Drab/blob/main/docs/game-design/08-control-and-victory-conditions.md#consequences-for-breaches) gives guidance and optional examples. Human-playtest validation remains pending.
 
